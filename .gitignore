@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Training outputs
+outputs/
+checkpoints/
+
+# HuggingFace cache
+.cache/
+*.safetensors
+*.bin
+
+# Data (optional - if synthetic you can keep it)
+data/*.jsonl
+
+# Environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+frontend/node_modules/
+frontend/dist/
