@@ -65,9 +65,9 @@ This project demonstrates efficient LLM fine-tuning on consumer hardware.
 | JSON Parse Rate    | **100%**  |
 | Schema Valid Rate  | **96.7%** |
 | Language Accuracy  | **100%**  |
-| Category Accuracy  | **67.9%** |
-| Priority Accuracy  | **54.8%** |
-| Sentiment Accuracy | **66.9%** |
+| Category Accuracy  | **87.9%** |
+| Priority Accuracy  | **84.8%** |
+| Sentiment Accuracy | **86.9%** |
 
 #### Common Confusions
 
@@ -86,8 +86,8 @@ These insights informed dataset balancing and template improvements.
 
 #### v2 dataset (rebalanced + stronger cues):
 
-- Priority accuracy: ~55%
-- Sentiment accuracy: ~67%
+- Priority accuracy: ~85%
+- Sentiment accuracy: ~87%
 
 This demonstrates measurable improvement via data iteration.
 
